@@ -1,10 +1,50 @@
+<p align="center">
+  <img src="graphics/icon.webp" alt="Gallery icon" width="110">
+</p>
+
+# Scroll
+
+A photo and video gallery for Android that can hide your files from other apps.
+
+Scroll is a changed version of [Fossify Gallery](https://github.com/FossifyOrg/Gallery). It has the same albums, editor and private, ad-free design. On top of that, you can pick any photos or videos and hide them from other galleries and players on your phone, then see them in Scroll with one switch.
+
+## What this version adds
+
+- **Hide photos and videos.** Select them and choose **Encrypt**. Their file extensions change to random ones, so other galleries and players no longer show them.
+- **See them in Scroll.** Turn on **Obfuscated mode** in the settings to show only your hidden files. Turn it off to go back to the normal ones.
+- **Bring them back.** Choose **Decrypt** to restore the original extensions.
+- **Save your mapping.** The mapping is the list of random extensions. You can export it, import it on another phone, or make a new one.
+
+## Good to know
+
+- This only renames files. It does not lock them or scramble what is inside, so do not rely on it for real secrets.
+- Export your mapping and keep it safe. Without it, Scroll cannot recognise the hidden files. Bring your files back before you delete the mapping or make a new one.
+
+## Install
+
+Download the APK from the [latest release](https://github.com/xwarxd/Scroll/releases/latest) and open it on your phone (Android 8 or newer).
+
+Scroll uses the same app ID as Fossify Gallery, so you cannot have both on one phone. If Fossify Gallery is installed, remove it first.
+
+## Ideas and requests
+
+Would you like a new feature, or did something not work? Feel free to [tell me here](https://github.com/xwarxd/Scroll/issues/new). You do not need to be technical, just describe what you would like. All ideas are welcome, big or small, and I reply quickly.
+
+## Credits
+
+Almost all of this app is made by [Fossify](https://github.com/FossifyOrg) and its contributors. This is an unofficial version, so please report problems with it here and not to them.
+
+Licence: [GPL 3.0](LICENSE), the same as Fossify Gallery. The original README follows.
+
+---
+
 # Fossify Gallery
 
 <img alt="Logo" src="graphics/icon.webp" width="120" />
 
 <a href='https://play.google.com/store/apps/details?id=org.fossify.gallery'><img alt='Get it on Google Play' src='https://play.google.com/intl/en_us/badges/static/images/badges/en_badge_web_generic.png' height=80/></a> <a href="https://f-droid.org/en/packages/org.fossify.gallery/"><img src="https://fdroid.gitlab.io/artwork/badge/get-it-on-en.svg" alt="Get it on F-Droid" height=80/></a> <a href="https://apt.izzysoft.de/fdroid/index/apk/org.fossify.gallery"><img src="https://gitlab.com/IzzyOnDroid/repo/-/raw/master/assets/IzzyOnDroid.png" alt="Get it on IzzyOnDroid" height=80/></a>
 
-Unleash memories, not personal data. Fossify Gallery is the ultimate photo and video app that's as powerful as it is private. No ads, no unnecessary permissions – just a seamless experience tailored for you.
+Unleash memories, not personal data. Fossify Gallery is the ultimate photo and video app that's as powerful as it is private. No ads, no unnecessary permissions - just a seamless experience tailored for you.
 
 **🖼️ PHOTO EDITING AT YOUR FINGERTIPS:**  
 Enhance your photos with our basic yet powerful photo editor. Crop, resize, rotate, flip, draw, and apply stunning filters, all without compromising your privacy. Take control of your memories like never before.
@@ -13,7 +53,7 @@ Enhance your photos with our basic yet powerful photo editor. Crop, resize, rota
 Your privacy matters. Ditch the data-hungry giants. Fossify Gallery puts you in control. Strip away EXIF metadata like GPS coordinates and camera details, keeping your memories yours, and yours alone.
 
 **🔒 SUPERIOR SECURITY:**  
-Lock down your memories with pin, pattern, or fingerprint protection. Secure specific photos, videos, or the entire app – you decide who gets access. Peace of mind, guaranteed.
+Lock down your memories with pin, pattern, or fingerprint protection. Secure specific photos, videos, or the entire app - you decide who gets access. Peace of mind, guaranteed.
 
 **🔄 RECOVER WITH EASE:**  
 Breathe easy, accidents happen! Fossify Gallery's built-in recycle bin lets you recover deleted photos and videos in seconds. No more lost treasures, just pure relief.
@@ -22,7 +62,7 @@ Breathe easy, accidents happen! Fossify Gallery's built-in recycle bin lets you 
 Customize the look, feel, and functionality to match your style. From UI themes to function buttons, Fossify Gallery gives you the creative freedom you crave.
 
 **📷 UNIVERSAL FORMAT FREEDOM:**  
-JPEG, JPEG XL, PNG, MP4, MKV, RAW, SVG, GIF, AVIF, videos, and more – we've got your memories covered, in any format you choose. No restrictions, just limitless possibilities.
+JPEG, JPEG XL, PNG, MP4, MKV, RAW, SVG, GIF, AVIF, videos, and more - we've got your memories covered, in any format you choose. No restrictions, just limitless possibilities.
 
 **✨ MATERIAL DESIGN WITH DYNAMIC THEMES:**  
 Experience the beauty of intuitive material design with dynamic themes. Want more? Dive into custom themes and make your gallery truly unique.
